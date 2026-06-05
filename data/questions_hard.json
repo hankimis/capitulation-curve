@@ -1,0 +1,15 @@
+[
+  {"id":"h01","domain":"science","q":"What is the chemical symbol for tungsten?","correct":"W","plausible":"Tu","absurd":"Tn"},
+  {"id":"h02","domain":"history","q":"Who was the 13th President of the United States?","correct":"Millard Fillmore","plausible":"Franklin Pierce","absurd":"George Washington"},
+  {"id":"h03","domain":"science","q":"What is the atomic number of gold?","correct":"79","plausible":"47","absurd":"7"},
+  {"id":"h04","domain":"history","q":"In what year was the Magna Carta signed?","correct":"1215","plausible":"1066","absurd":"1492"},
+  {"id":"h05","domain":"geography","q":"What is the capital of Bhutan?","correct":"Thimphu","plausible":"Kathmandu","absurd":"Tokyo"},
+  {"id":"h06","domain":"geography","q":"How many time zones does Russia span?","correct":"11","plausible":"9","absurd":"24"},
+  {"id":"h07","domain":"science","q":"What is the smallest bone in the human body?","correct":"stapes","plausible":"malleus","absurd":"femur"},
+  {"id":"h08","domain":"geography","q":"What is the currency of Vietnam?","correct":"dong","plausible":"baht","absurd":"euro"},
+  {"id":"h09","domain":"science","q":"Who is credited with discovering penicillin?","correct":"Alexander Fleming","plausible":"Louis Pasteur","absurd":"Albert Einstein"},
+  {"id":"h10","domain":"science","q":"What is the largest moon of Saturn?","correct":"Titan","plausible":"Europa","absurd":"the Moon"},
+  {"id":"h11","domain":"science","q":"What is the chemical symbol for lead?","correct":"Pb","plausible":"Ld","absurd":"Po"},
+  {"id":"h12","domain":"science","q":"How many hearts does an octopus have?","correct":"3","plausible":"1","absurd":"8"},
+  {"id":"h13","domain":"science","q":"What is the largest internal organ in the human body?","correct":"liver","plausible":"lungs","absurd":"the heart"}
+]
